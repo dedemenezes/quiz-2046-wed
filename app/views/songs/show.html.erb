@@ -1,0 +1,10 @@
+<h1><%= @song.title %></h1>
+
+<% if @song.reviews.present? %>
+  <h2>Reviews para música <%= @song.title %>:</h2>
+  <ul>
+    <% @song.reviews.each do |review| %>
+      <li><%= review.content %></li>
+    <% end %>
+  </ul>
+<% end %>

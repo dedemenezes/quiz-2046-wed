@@ -1,0 +1,9 @@
+<h1>Add song</h1>
+
+<%= form_with model: @song do |f| %>
+  <%= f.label :title %>
+  <%= f.text_field :title %>
+  <%= f.label :year %>
+  <%= f.number_field :year %>
+  <%= f.submit %>
+<% end %>

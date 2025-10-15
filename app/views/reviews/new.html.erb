@@ -1,0 +1,10 @@
+
+<h1>NEw Review</h1>
+
+<form action="/songs/:song_id/reviews"></form>
+<%# SEMPRE PRIMEIRO O PARENT DEPOIS O CHILD %>
+<%= form_with model: [@song, @review] do |f| %>
+  <%= f.label :content %>
+  <%= f.text_field :content %>
+  <%= f.submit %>
+<% end %>
